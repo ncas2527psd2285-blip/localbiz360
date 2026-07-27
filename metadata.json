@@ -1,0 +1,6 @@
+{
+  "name": "LocalBiz360",
+  "description": "A cloud-based multi-tenant SaaS platform for small businesses to manage customers, appointments, inventory, invoicing, employees, reports, and AI analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
